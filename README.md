@@ -1,6 +1,7 @@
 # Introduction Video Player
 
 **IntroVidPlayer** (Introduction Video Player) plays an introduction video across your displays after Windows has finished loading.
+Download the application from the [Releases](https://github.com/MurderCubeK59/IntroVidPlayer/releases) page.
 
 ## What it does
 
