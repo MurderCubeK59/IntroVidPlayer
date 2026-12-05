@@ -8,4 +8,5 @@ FadeTime=0.5,
 Volume=100,
 SystemVolume=100,
 AllDisplay=true,
+FadeOnInput=false,
 }
