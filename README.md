@@ -14,7 +14,7 @@ Download the application from the [Releases](https://github.com/MurderCubeK59/In
 
 ## Configuration
 
-The settings file lets you customize playback. If the file is deleted, the executable uses its built-in default settings.
+The "options.txt" file lets you customize playback. If the file is deleted, the executable uses its built-in default settings.
 
 | Setting | Default | Description |
 |---|---:|---|
