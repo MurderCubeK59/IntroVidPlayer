@@ -10,6 +10,7 @@ Download the application from the [Releases](https://github.com/MurderCubeK59/In
 - Temporarily blocks keyboard and mouse input, except for **Ctrl+Alt+Delete**.
 - Fades out when the video finishes.
 - Lets you trigger an early fade-out with **Ctrl+X+C**.
+- Plays `video.mp4` from the same folder as the executable instead of the default video, if that file is present.
 
 ## Configuration
 
@@ -33,4 +34,4 @@ All settings can also be passed as command-line arguments. Use the setting name 
 
 Example:
 ```cmd
-IntroVidPlayer.exe --FadeTime 0.5 --Video "C:\Vid.mp4"
+IntroVidPlayer.exe --FadeTime 0.5 --Video "VID.mp4"
