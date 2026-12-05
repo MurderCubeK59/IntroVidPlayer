@@ -1,0 +1,11 @@
+{
+Loop=false,
+WaitForDesktop=true,
+FillScreen=true,
+MinStartDelay=1,
+MaxStartDelay=60000,
+FadeTime=0.5,
+Volume=100,
+SystemVolume=100,
+AllDisplay=true,
+}
