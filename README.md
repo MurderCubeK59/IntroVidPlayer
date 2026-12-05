@@ -27,6 +27,7 @@ The "options.txt" file lets you customize playback. If the file is deleted, the 
 | `Volume` | `100` | Program volume, from `0` to `100`. |
 | `SystemVolume` | `100` | Windows volume while the video plays. Set to `-1` to leave system volume unchanged. |
 | `AllDisplay` | `true` | Shows the video on all displays. Audio plays only on the main display. |
+| `FadeOnInput` | `false` | Any key press or mouse movement fades the video away |
 
 ## Command-line usage
 
